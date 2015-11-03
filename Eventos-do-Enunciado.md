@@ -13,5 +13,5 @@
 | removeShare | file, usr1, usr2 | Revokes access permission of usr2 to file, if usr1 has access to the ﬁle; removes the local version of file from usr2     | 12, 20, 21, 22, 28, | 
 | changeSharingMode | file, usr, mode | Changes the sharing mode of file to mode, if usr is the owner of the ﬁle | 12(?), 16, 20, 21, 22, 29, 30, 32, 35, 36 |  
 | turnOnBU | file, usr | Starts logging the versions of file starting from the current version in GitBob; usr needs to have access to file | 12, 39, 40, 41, 48, 49, 50| 
-| turnOﬀBU | file, usr | Stops logging the versions of file and discards all the log associated with file; usr needs to have access to file | qualquer | 
-| downloadFromArchive | file, usr | Downloads the version of file at the time that it was removed from GitBob; usr needs to be a user that had access to file at that moment | qualquer | 
+| turnOﬀBU | file, usr | Stops logging the versions of file and discards all the log associated with file; usr needs to have access to file | 12, 39, 40, 41, 48, 49, 50| 
+| downloadFromArchive | file, usr | Downloads the version of file at the time that it was removed from GitBob; usr needs to be a user that had access to file at that moment | 18, 25, 42, 43, 46| 
