@@ -2,8 +2,7 @@
 | Evento | Input | Effect| Restriçoes| 
 | --------- | --------------- | -------- | ---- |
 |  newUser | usr, type, mail  |  Creates a new user with identiﬁer usr, with the given proﬁle type, and with the given e-mail | 1, 2, 3, 4, 5| 
-| removeUser | usr |  Removes the registered user usr from GitBob
-| 6, 14, 24, 43| 
+| removeUser | usr |  Removes the registered user usr from GitBob| 6, 14, 24, 43| 
 | upgradePremium | usr | Upgrades the proﬁle type of usr from BASIC to PREMIUM | 7, 9 | 
 | downgradeBasic | usr |Downgrades the proﬁle type of usr from PREMIUM to BASIC| 8, 9, 31, 45 | 
 | addFile | file, size, owner | Adds a new ﬁle file to GitBob, with the given size and owner. The ﬁle starts at version 1. | 10, 13, 15, 16, 17| 
@@ -13,6 +12,6 @@
 | shareFile | file, usr1, usr2  | Gives usr2 access to file from GitBob, if usr1 has access to the ﬁle; also, usr2 downloads the current version of file from GitBob | qualquer | 
 | removeShare | file, usr1, usr2 | Revokes access permission of usr2 to file, if usr1 has access to the ﬁle; removes the local version of file from usr2     | 12, 20, 21, 22, 28, | 
 | changeSharingMode | file, usr, mode | Changes the sharing mode of file to mode, if usr is the owner of the ﬁle | 12(?), 16, 20, 21, 22, 29, 30, 32, 35, 36 |  
-| turnOnBU | file, usr | Starts logging the versions of file starting from the current version in GitBob; usr needs to have access to file | qualquer | 
+| turnOnBU | file, usr | Starts logging the versions of file starting from the current version in GitBob; usr needs to have access to file | 12, 39, 40, 41, 48, 49, 50| 
 | turnOﬀBU | file, usr | Stops logging the versions of file and discards all the log associated with file; usr needs to have access to file | qualquer | 
 | downloadFromArchive | file, usr | Downloads the version of file at the time that it was removed from GitBob; usr needs to be a user that had access to file at that moment | qualquer | 
