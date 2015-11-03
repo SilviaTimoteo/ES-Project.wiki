@@ -7,7 +7,7 @@
 | downgradeBasic | usr |Downgrades the proﬁle type of usr from PREMIUM to BASIC| 8, 9, 31, 45 | 
 | addFile | file, size, owner | Adds a new ﬁle file to GitBob, with the given size and owner. The ﬁle starts at version 1. | 10 (axm File), 13, 15, 16, 17| 
 | removeFile | file, usr | Removes file from GitBob and records its last version in an archive, if usr has access to the ﬁle; removes the local version of file from all users | qualquer | 
-| uploadFile | file, usr | Uploads a new version of file to GitBob, if usr has access to the ﬁle | qualquer | 
+| uploadFile | file, usr | Uploads a new version of file to GitBob, if usr has access to the ﬁle | 11, | 
 |  downloadFile | file, usr | Downloads the current version of file from GitBob, if usr has access to the ﬁle | qualquer | 
 | shareFile | file, usr1, usr2  | Gives usr2 access to file from GitBob, if usr1 has access to the ﬁle; also, usr2 downloads the current version of file from GitBob | qualquer | 
 | removeShare | file, usr1, usr2 | Revokes access permission of usr2 to file, if usr1 has access to the ﬁle; removes the local version of file from usr2     | 12, 20, 21, 22, 28, | 
