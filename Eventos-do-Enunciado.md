@@ -11,10 +11,8 @@
 | uploadFile | file, usr | Uploads a new version of file to GitBob, if usr has access to the ﬁle | qualquer | 
 |  downloadFile | file, usr | Downloads the current version of file from GitBob, if usr has access to the ﬁle | qualquer | 
 | shareFile | file, usr1, usr2  | Gives usr2 access to file from GitBob, if usr1 has access to the ﬁle; also, usr2 downloads the current version of file from GitBob | qualquer | 
-| removeShare | file, usr1, usr2 | Revokes access permission of usr2 to file, if usr1 has access to the ﬁle; removes the local version of file from usr2     | qualquer | 
-| changeSharingMode | file, usr, mode | Changes the sharing mode of file to mode, if usr is the owner of the ﬁle | qualquer | 
+| removeShare | file, usr1, usr2 | Revokes access permission of usr2 to file, if usr1 has access to the ﬁle; removes the local version of file from usr2     | 12, 20, 21, 22, 28, | 
+| changeSharingMode | file, usr, mode | Changes the sharing mode of file to mode, if usr is the owner of the ﬁle | 12(?), 16, 20, 21, 22, 29, 30, 32, 35, 36 |  
 | turnOnBU | file, usr | Starts logging the versions of file starting from the current version in GitBob; usr needs to have access to file | qualquer | 
 | turnOﬀBU | file, usr | Stops logging the versions of file and discards all the log associated with file; usr needs to have access to file | qualquer | 
 | downloadFromArchive | file, usr | Downloads the version of file at the time that it was removed from GitBob; usr needs to be a user that had access to file at that moment | qualquer | 
-
-
