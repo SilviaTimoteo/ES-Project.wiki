@@ -1,12 +1,12 @@
 
 | Evento | Input | Effect| Restriçoes| 
 | --------- | --------------- | -------- | ---- |
-|  newUser | usr, type, mail  |  Creates a new user with identiﬁer usr, with the given proﬁle type, and with the given e-mail | qualquer | 
+|  newUser | usr, type, mail  |  Creates a new user with identiﬁer usr, with the given proﬁle type, and with the given e-mail | 1, 2, 3, 4, 5| 
 | removeUser | usr |  Removes the registered user usr from GitBob
 | qualquer | 
-| upgradePremium | usr | Upgrades the proﬁle type of usr from BASIC to PREMIUM | qualquer | 
-| downgradeBasic | usr |Downgrades the proﬁle type of usr from PREMIUM to BASIC| qualquer | 
-| addFile | file, size, owner | Adds a new ﬁle file to GitBob, with the given size and owner. The ﬁle starts at version 1. | qualquer | 
+| upgradePremium | usr | Upgrades the proﬁle type of usr from BASIC to PREMIUM | 7, 9 | 
+| downgradeBasic | usr |Downgrades the proﬁle type of usr from PREMIUM to BASIC| 8, 9, 31, 45 | 
+| addFile | file, size, owner | Adds a new ﬁle file to GitBob, with the given size and owner. The ﬁle starts at version 1. | 10, 13, 15, 16, 17| 
 | removeFile | file, usr | Removes file from GitBob and records its last version in an archive, if usr has access to the ﬁle; removes the local version of file from all users | qualquer | 
 | uploadFile | file, usr | Uploads a new version of file to GitBob, if usr has access to the ﬁle | qualquer | 
 |  downloadFile | file, usr | Downloads the current version of file from GitBob, if usr has access to the ﬁle | qualquer | 
